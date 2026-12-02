@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "checkedBy": "Claude (Cowork) — resmi sitelerden",
   "note": "Tarih resmi sitede yoksa null bırakılır; tahmin edilmez.",
   "congresses": [
@@ -245,8 +245,8 @@
           "url": "https://www.isaps.org/education/events/olympiad-london-2027/",
           "abstractDeadline": "2027-02-26",
           "note": {
-            "tr": "Bildiri gönderimi 01.12.2026'da açılıyor; son tarih 26.02.2027.",
-            "en": "Abstract submission opens 1 Dec 2026; deadline 26 Feb 2027."
+            "tr": "Bildiri gönderimi 01.12.2026'da açıldı; son tarih 26.02.2027.",
+            "en": "Abstract submission opened 1 Dec 2026; deadline 26 Feb 2027."
           },
           "sources": [
             "https://www.isaps.org/education/events/",
