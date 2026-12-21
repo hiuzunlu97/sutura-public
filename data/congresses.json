@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "checkedBy": "Claude (Cowork) — resmi sitelerden",
   "note": "Tarih resmi sitede yoksa null bırakılır; tahmin edilmez.",
   "congresses": [
@@ -39,14 +39,15 @@
             "en": "USA"
           },
           "url": "https://www.plasticsurgerythemeeting.com/",
-          "abstractDeadline": null,
+          "abstractDeadline": "2027-02-25",
           "note": {
-            "tr": "Eğitim oturumu önerileri (kurs/panel) için son tarih 23.11.2026; bildiri son tarihi açıklanmadı.",
-            "en": "Educational proposals (courses/panels) close 23 Nov 2026; abstract deadline not announced."
+            "tr": "Bildiri gönderimi açık; son tarih 25.02.2027 (uzatılmayacak).",
+            "en": "Abstract submission open; deadline 25 Feb 2027 (no extension)."
           },
           "sources": [
             "https://www.plasticsurgery.org/for-medical-professionals/education/events/symposia-calendar",
-            "https://www.plasticsurgerythemeeting.com/programming/2027-educational-proposals"
+            "https://www.plasticsurgerythemeeting.com/programming/2027-educational-proposals",
+            "https://www.plasticsurgerythemeeting.com/programming/2027-abstract-proposals"
           ]
         },
         {
