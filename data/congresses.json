@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "checkedBy": "Claude (Cowork) — resmi sitelerden",
   "note": "Tarih resmi sitede yoksa null bırakılır; tahmin edilmez.",
   "congresses": [
@@ -311,6 +311,38 @@
           "sources": [
             "https://www.euraps.org/meetings/upcoming-meeting/euraps-meeting-2027/",
             "https://www.euraps.org/meetings/upcoming-meeting/abstract-guidelines/"
+          ]
+        },
+        {
+          "name": "EURAPS Meeting 2028",
+          "start": "2028-05-25",
+          "end": "2028-05-27",
+          "city": "Ghent",
+          "country": {
+            "tr": "Belçika",
+            "en": "Belgium"
+          },
+          "url": "https://www.euraps.org/meetings/future-meetings/",
+          "abstractDeadline": null,
+          "note": null,
+          "sources": [
+            "https://www.euraps.org/meetings/future-meetings/"
+          ]
+        },
+        {
+          "name": "EURAPS Meeting 2029",
+          "start": "2029-05-24",
+          "end": "2029-05-26",
+          "city": "Venice",
+          "country": {
+            "tr": "İtalya",
+            "en": "Italy"
+          },
+          "url": "https://www.euraps.org/meetings/future-meetings/",
+          "abstractDeadline": null,
+          "note": null,
+          "sources": [
+            "https://www.euraps.org/meetings/future-meetings/"
           ]
         }
       ]
